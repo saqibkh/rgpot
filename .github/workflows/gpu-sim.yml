@@ -78,6 +78,9 @@ jobs:
     timeout-minutes: 90
 name: GPU Simulator
 on:
+  push:
+    branches:
+    - verify-gpu-sim-pr
   schedule:
   - cron: 0 6 * * 1
   workflow_dispatch: {}
